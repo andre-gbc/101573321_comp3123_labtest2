@@ -83,10 +83,11 @@ Application screenshots will be added here.
 <!-- Add main application screenshot here -->
 
 ### City Search
-<!-- Add screenshot showing another searched city here -->
+![Main Application](appsc.png)
 
 ### Postman API Response
-<!-- Add successful Postman response screenshot here -->
+![Main Application](postman.png)
+
 
 ## Notes and Assumptions
 
