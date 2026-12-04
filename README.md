@@ -1,70 +1,104 @@
-# Getting Started with Create React App
+# Weather App – COMP3123 Lab Test 2
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## Project Description
 
-## Available Scripts
+This project is a weather application built using React for COMP3123 Lab Test 2. It allows users to search for any city and view its current weather conditions using the OpenWeatherMap API.
 
-In the project directory, you can run:
+The application displays the current temperature, weather conditions, weather icon, feels-like temperature, humidity, and wind speed. It also includes a dynamic background that changes between a daytime and nighttime theme depending on the city's sunrise and sunset times.
 
-### `npm start`
+## Technologies Used
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- **React** – Building the user interface.
+- **JavaScript** – Application functionality.
+- **CSS** – Styling and responsive layout.
+- **OpenWeatherMap API** – Retrieving current weather information.
+- **Fetch API** – Making HTTP requests.
+- **RxJS** – Using observables to handle asynchronous API requests.
+- **Vite** – Development server and build tool.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Features
 
-### `npm test`
+- Search for weather by city name.
+- Display current temperature in Celsius.
+- Display weather conditions and corresponding weather icons.
+- Show humidity, wind speed, and feels-like temperature.
+- Automatically load Toronto weather when the application starts.
+- Dynamic day and night backgrounds based on local sunrise and sunset times.
+- Loading and error messages.
+- Responsive user interface.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## API Used
 
-### `npm run build`
+This application uses the **OpenWeatherMap Current Weather Data API**.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+API endpoint:
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+`https://api.openweathermap.org/data/2.5/weather`
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+The application uses the following API information:
 
-### `npm run eject`
+- City name
+- Country
+- Temperature
+- Feels-like temperature
+- Weather description
+- Weather icon
+- Humidity
+- Wind speed
+- Sunrise and sunset times
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+An API key is required to use the service.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## Installation and Setup
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+1. Clone the repository:
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+   `git clone YOUR_GITHUB_REPOSITORY_URL`
 
-## Learn More
+2. Navigate into the project folder:
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+   `cd YOUR_PROJECT_FOLDER`
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+3. Install dependencies:
 
-### Code Splitting
+   `npm install`
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+4. Create a `.env` file in the project root.
 
-### Analyzing the Bundle Size
+5. Add your OpenWeatherMap API key:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+   `VITE_OPENWEATHER_API_KEY=YOUR_API_KEY`
 
-### Making a Progressive Web App
+6. Start the development server:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+   `npm run dev`
 
-### Advanced Configuration
+7. Open the local URL provided by Vite in your browser.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+## Screenshots
 
-### Deployment
+Application screenshots will be added here.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+### Main Application
+<!-- Add main application screenshot here -->
 
-### `npm run build` fails to minify
+### City Search
+<!-- Add screenshot showing another searched city here -->
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+### Postman API Response
+<!-- Add successful Postman response screenshot here -->
+
+## Notes and Assumptions
+
+- Temperature is displayed in Celsius.
+- Wind speed is displayed in metres per second.
+- Toronto is the default city when the application first loads.
+- Users must enter a valid city name to retrieve weather information.
+- The daytime and nighttime themes are determined using the sunrise and sunset timestamps returned by the API.
+- An active OpenWeatherMap API key is required.
+- The API key is stored in an environment variable and should not be committed to GitHub.
+
+## Author
+
+COMP3123 Lab Test 2  
+Student ID: 101573321
